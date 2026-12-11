@@ -1,0 +1,9 @@
+langchain-core
+langchain-community
+langchain-classic
+langchain-chroma
+chromadb
+rank_bm25
+langchain-huggingface
+sentence-transformers
+langchain-groq
